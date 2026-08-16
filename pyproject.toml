@@ -1,0 +1,12 @@
+[project]
+name = "reddit-pain-finder"
+version = "0.1.0"
+description = "Local Reddit pain-point collector for product idea research"
+requires-python = ">=3.11"
+dependencies = [
+    "praw>=7.8.1",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.uv]
+package = false
